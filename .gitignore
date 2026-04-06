@@ -1,0 +1,15 @@
+# virtual env
+.venv/
+venv/
+
+# cache
+__pycache__/
+*.pyc
+
+# data
+known_faces/
+embeddings/
+*.pkl
+
+# system files
+.DS_Store
